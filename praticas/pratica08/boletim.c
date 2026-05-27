@@ -1,0 +1,7 @@
+#include <stdio.h>
+int main() {
+
+    // Ler as notas de uma turma de 10 alunos, sendo 2 notas por aluno. Calcular a média de cada aluno e exibir o boletim de notas;
+
+    return 0;
+}
