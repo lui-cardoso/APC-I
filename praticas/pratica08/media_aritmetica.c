@@ -6,35 +6,35 @@ int main() {
     printf("* CÁLCULO DE MÉDIA ARITMÉTICA *\n");
     printf("Quantidade de números: ");
     scanf("%i", &n);
+    while(getchar() != '\n');
 
     int numeros[n];
     
-    printf("Digite um número inteiro:\n");
+    printf("Digite %i números inteiros separados por enter:\n", n);
     
     for (int i=0; i < n; i++) {
         scanf("%i", &numeros[i]);
+        while(getchar() != '\n');
+
     }
+
+    printf("NÚMEROS LIDOS: ");
+    for(int i=0; i<n; i++) {
+        printf("%i ", numeros[i]);
+    }
+    printf("\n");
 
     // Soma dos elementos
-    int soma;
-    for (i=0; i < n; i++) {
+    float soma;
+    for (int i=0; i < n; i++) {
         soma += numeros[i];
     }
+    printf("SOMA DOS ELEMENTOS: %.0f\n", soma);
 
-    // int n = 5; // Quantidade de números
-    // int numeros[5];
-    
-    // printf("Digite 5 numeros:\n");
-    // for(int i = 0; i < n; i++) {
-    //     scanf("%d", &numeros[i]);
-    // }
-
-    // printf("Numeros lidos:\n");
-    // for(int i = 0; i < n; i++) {
-    //     printf("%d ", numeros[i]);
-    // }
-
-    
+    // Cálculo da média aritmética
+    float media;
+    media = soma / n;
+    printf("MÉDIA ARITMÉTICA: %.2f\n\n", media);
 
     return 0;
 }
